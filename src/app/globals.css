@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
+  
+  --color-legal-navy: #0A192F;
+  --color-legal-gold: #C5A059;
+  --color-legal-gold-muted: #B49250;
+  --color-legal-accent: #D4AF37;
+  
+  --color-background: #0A192F;
+  --color-foreground: #FFFFFF;
+}
+
+:root {
+  --background: #0A192F;
+  --foreground: #FFFFFF;
+  --legal-navy: #0A192F;
+  --legal-gold: #C5A059;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+/* Custom Utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(to right, #C5A059, #F9D976, #C5A059);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
