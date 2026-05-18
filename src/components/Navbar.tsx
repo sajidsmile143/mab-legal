@@ -28,17 +28,17 @@ export default function Navbar() {
             <Scale className="w-8 h-8 text-legal-gold" />
             <div className="flex flex-col">
               <span className="text-xl font-serif font-bold tracking-tight text-white leading-none">
-                Muhammad Ajmal Bhatti
+                MUHAMMAD AJMAL BHATTI
               </span>
-              <span className="text-[10px] uppercase tracking-[0.2em] text-legal-gold font-sans font-medium">
-                Advocate High Court
+              <span className="text-[9px] uppercase tracking-[0.12em] text-legal-gold font-sans font-medium">
+                Advocate High Court & Judicial Instructor
               </span>
             </div>
           </div>
 
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-8">
-            {["Home", "About", "Practice Areas", "Overseas Clients", "FAQ"].map((item) => (
+            {["Home", "About", "Practice Areas", "Overseas Clients", "Testimonials", "FAQ"].map((item) => (
               <a
                 key={item}
                 href={`#${item.toLowerCase().replace(" ", "-")}`}
@@ -78,7 +78,7 @@ export default function Navbar() {
             className="md:hidden glass-panel border-t border-white/10"
           >
             <div className="px-4 pt-2 pb-6 space-y-4">
-              {["Home", "About", "Practice Areas", "Overseas Clients", "FAQ"].map((item) => (
+              {["Home", "About", "Practice Areas", "Overseas Clients", "Testimonials", "FAQ"].map((item) => (
                 <a
                   key={item}
                   href={`#${item.toLowerCase().replace(" ", "-")}`}

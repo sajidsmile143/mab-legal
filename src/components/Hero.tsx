@@ -50,11 +50,11 @@ export default function Hero() {
             
             <div className="mt-12 grid grid-cols-3 gap-8 border-t border-white/10 pt-8">
               <div>
-                <div className="text-3xl font-serif font-bold text-legal-gold">8+</div>
+                <div className="text-3xl font-serif font-bold text-legal-gold">12+</div>
                 <div className="text-xs uppercase tracking-widest text-white/50">Years Exp</div>
               </div>
               <div>
-                <div className="text-3xl font-serif font-bold text-legal-gold">500+</div>
+                <div className="text-3xl font-serif font-bold text-legal-gold">2000+</div>
                 <div className="text-xs uppercase tracking-widest text-white/50">Cases Solved</div>
               </div>
               <div>
@@ -97,7 +97,7 @@ export default function Hero() {
                 </div>
                 <div>
                   <div className="text-sm font-bold text-white">Advocate High Court</div>
-                  <div className="text-[10px] text-legal-gold font-bold uppercase tracking-widest">Licensed & Verified</div>
+                  <div className="text-[10px] text-legal-gold font-bold uppercase tracking-widest">& Judicial Instructor</div>
                 </div>
               </motion.div>
             </div>

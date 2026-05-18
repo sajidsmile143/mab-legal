@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import PracticeAreas from "@/components/PracticeAreas";
 import Overseas from "@/components/Overseas";
+import Testimonials from "@/components/Testimonials";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 
@@ -15,9 +16,11 @@ export default function Home() {
         <About />
         <PracticeAreas />
         <Overseas />
+        <Testimonials />
         <FAQ />
       </main>
       <Footer />
     </div>
   );
 }
+

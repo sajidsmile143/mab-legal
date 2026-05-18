@@ -12,7 +12,7 @@ export default function About() {
     },
     {
       title: "Proven Results",
-      desc: "Over 8 years of successful litigation in High Courts and Civil Courts.",
+      desc: "Over 12 years of successful litigation in High Courts and Civil Courts.",
       icon: Award,
     },
     {
@@ -48,7 +48,7 @@ export default function About() {
               A Legacy of <span className="text-legal-gold">Justice</span>
             </h2>
             <p className="text-lg text-white/70 mb-10 leading-relaxed">
-              Muhammad Ajmal Bhatti is an esteemed Advocate of the High Court, known for his relentless dedication to justice. With a deep understanding of the Pakistani legal system, he provides strategic defense and consultancy that protects the rights of his clients locally and worldwide.
+              MUHAMMAD AJMAL BHATTI is an esteemed Advocate of the High Court, known for his relentless dedication to justice. With a deep understanding of the Pakistani legal system, he provides strategic defense and consultancy that protects the rights of his clients locally and worldwide.
             </p>
 
             <div className="grid gap-6">

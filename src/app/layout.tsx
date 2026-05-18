@@ -13,7 +13,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Muhammad Ajmal Bhatti | Advocate High Court Pakistan",
+  title: "MUHAMMAD AJMAL BHATTI | Advocate High Court & Judicial Instructor",
   description: "Excellence in legal advocacy, consultancy, and remote representation for overseas Pakistanis. Handling Civil, Criminal, Family, and Revenue matters with integrity.",
 };
 
